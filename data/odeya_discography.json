@@ -1,0 +1,1300 @@
+{
+  "albums": [
+    {
+      "id": "alb-המצעד-הבינלאומי-השנתי-של-גלגלצ",
+      "title": "המצעד הבינלאומי השנתי של גלגלצ",
+      "type": "LP",
+      "coverUrl": "",
+      "year": 2022
+    },
+    {
+      "id": "alb-אור",
+      "title": "אור",
+      "type": "LP",
+      "coverUrl": "",
+      "year": 2021
+    },
+    {
+      "id": "alb-האמת",
+      "title": "האמת",
+      "type": "LP",
+      "coverUrl": "",
+      "year": 2023
+    },
+    {
+      "id": "alb-מחתנים-את-הלוחמים",
+      "title": "מחתנים את הלוחמים",
+      "type": "LP",
+      "coverUrl": "",
+      "year": 2024
+    },
+    {
+      "id": "alb-האמת--אושר",
+      "title": "האמת / אושר",
+      "type": "LP",
+      "coverUrl": "",
+      "year": 2023
+    },
+    {
+      "id": "alb-ילדה-של-אמונה",
+      "title": "ילדה של אמונה",
+      "type": "LP",
+      "coverUrl": "",
+      "year": 2024
+    },
+    {
+      "id": "alb-חרבות-ברזל",
+      "title": "חרבות ברזל",
+      "type": "LP",
+      "coverUrl": "",
+      "year": 2023
+    },
+    {
+      "id": "alb-אור--יעלה-ויבוא",
+      "title": "אור / יעלה ויבוא",
+      "type": "LP",
+      "coverUrl": "",
+      "year": 2021
+    },
+    {
+      "id": "alb-גן-עדן-של-משוגעים",
+      "title": "גן עדן של משוגעים",
+      "type": "LP",
+      "coverUrl": "",
+      "year": 2024
+    },
+    {
+      "id": "alb-van-dam",
+      "title": "Van da'M",
+      "type": "LP",
+      "coverUrl": "",
+      "year": 2025
+    },
+    {
+      "id": "alb-פסקול-הסרט-קרוב-אלי",
+      "title": "פסקול הסרט קרוב אלי",
+      "type": "LP",
+      "coverUrl": "",
+      "year": 2024
+    },
+    {
+      "id": "alb-כל-הלחנים-נגמרו",
+      "title": "כל הלחנים נגמרו",
+      "type": "LP",
+      "coverUrl": "",
+      "year": 2025
+    },
+    {
+      "id": "alb-חלק-לא-נפרד-מאחרים",
+      "title": "חלק לא נפרד מאחרים",
+      "type": "LP",
+      "coverUrl": "",
+      "year": 2025
+    },
+    {
+      "id": "alb-להרים",
+      "title": "להרים",
+      "type": "LP",
+      "coverUrl": "",
+      "year": 2024
+    },
+    {
+      "id": "alb-תסמינים-של-פרידה",
+      "title": "תסמינים של פרידה",
+      "type": "LP",
+      "coverUrl": "",
+      "year": 2023
+    }
+  ],
+  "songs": [
+    {
+      "id": "song-i-wanna-be-yours",
+      "title": "I Wanna Be Yours",
+      "albumId": "",
+      "year": 2023,
+      "collaborators": [
+        "רד בנד"
+      ],
+      "composers": [
+        "אלכס טרנר",
+        "ג'ון קופר קלארק"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-snap",
+      "title": "Snap",
+      "albumId": "alb-המצעד-הבינלאומי-השנתי-של-גלגלצ",
+      "year": 2022,
+      "collaborators": [],
+      "composers": [
+        "רוזה לין",
+        "לארזו פרינסיפטו",
+        "ג'רמי דוסולט",
+        "אלי קריסטל",
+        "תמר קפרליאן",
+        "קורת'ני הראל"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-אבא-אין-לי-שאלות",
+      "title": "אבא אין לי שאלות",
+      "albumId": "alb-אור",
+      "year": 2021,
+      "collaborators": [],
+      "composers": [
+        "גיא",
+        "יהל"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-אודליטה",
+      "title": "אודליטה",
+      "albumId": "",
+      "year": 2025,
+      "collaborators": [
+        "נויה ציקורל"
+      ],
+      "composers": [
+        "נויה ציקורל"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-אוהבת-אותך-בטעות",
+      "title": "אוהבת אותך בטעות",
+      "albumId": "alb-האמת",
+      "year": 2022,
+      "collaborators": [
+        "החללית"
+      ],
+      "composers": [
+        "אלי פרץ",
+        "אודיה אזולאי",
+        "אופיר מלול"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-אור",
+      "title": "אור",
+      "albumId": "alb-אור",
+      "year": 2020,
+      "collaborators": [],
+      "composers": [
+        "אודיה אזולאי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-אין-אותי-יותר",
+      "title": "אין אותי יותר",
+      "albumId": "alb-אור",
+      "year": 2021,
+      "collaborators": [
+        "יהל דורון"
+      ],
+      "composers": [
+        "לא ידוע"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-אינטלקטוערס",
+      "title": "אינטלקטוערס",
+      "albumId": "alb-האמת",
+      "year": 2022,
+      "collaborators": [
+        "עמית מרדכי",
+        "עידו נצר"
+      ],
+      "composers": [
+        "עמית מרדכי",
+        "עידו נצר",
+        "אודיה אזולאי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-אינטלקטוערסית",
+      "title": "אינטלקטוערסית",
+      "albumId": "",
+      "year": 2023,
+      "collaborators": [
+        "עמית מרדכי",
+        "עידו נצר",
+        "לירז רוסו"
+      ],
+      "composers": [
+        "עמית מרדכי",
+        "עידו נצר",
+        "לירז רוסו",
+        "אודיה אזולאי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-אלייךמצייר-אותך",
+      "title": "אלייך/מצייר אותך",
+      "albumId": "alb-מחתנים-את-הלוחמים",
+      "year": 2024,
+      "collaborators": [
+        "ליאור נרקיס"
+      ],
+      "composers": [
+        "צ'ולי זכאי",
+        "איתי זילברשטיין",
+        "מאיר עמר",
+        "סגיב כהן",
+        "לחן עממי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-אליס",
+      "title": "אליס",
+      "albumId": "",
+      "year": 2025,
+      "collaborators": [],
+      "composers": [
+        "אבי אוחיון",
+        "מתן דרור",
+        "אודיה אזולאי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-אם-אתה-שלי",
+      "title": "אם אתה שלי",
+      "albumId": "",
+      "year": 2024,
+      "collaborators": [
+        "גל אדם",
+        "מתן דרור",
+        "אושר כהן"
+      ],
+      "composers": [
+        "לא ידוע"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-אם-הייתי-צריכה",
+      "title": "אם הייתי צריכה",
+      "albumId": "alb-האמת",
+      "year": 2021,
+      "collaborators": [],
+      "composers": [
+        "אופק יקותיאל",
+        "משה בן אברהם"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-אני-ואתה",
+      "title": "אני ואתה",
+      "albumId": "",
+      "year": 2020,
+      "collaborators": [
+        "עדן אלנה",
+        "גיא",
+        "יהל",
+        "עידן עמדי",
+        "לירן דנינו",
+        "ספיר סבן",
+        "שלומי שבת",
+        "יובל דיין"
+      ],
+      "composers": [
+        "אריק איינשטיין",
+        "מיקי גבריאלוב"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-אני-פה",
+      "title": "אני פה",
+      "albumId": "alb-האמת--אושר",
+      "year": 2023,
+      "collaborators": [
+        "אושר כהן"
+      ],
+      "composers": [
+        "אודיה אזולאי",
+        "אושר כהן"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-אסטרולוגים-רבנים",
+      "title": "אסטרולוגים רבנים",
+      "albumId": "alb-ילדה-של-אמונה",
+      "year": 2024,
+      "collaborators": [],
+      "composers": [
+        "אודיה אזולאי",
+        "תמר יהלומי",
+        "יונתן קלימי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-את-לא-יודעת-כמה-שאני-אוהב-אותך",
+      "title": "את לא יודעת כמה שאני אוהב אותך",
+      "albumId": "",
+      "year": 2024,
+      "collaborators": [
+        "אבי אוחיון",
+        "מתן דרור"
+      ],
+      "composers": [
+        "מתן דרור"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-בגלגול-הבא",
+      "title": "בגלגול הבא",
+      "albumId": "",
+      "year": 2024,
+      "collaborators": [
+        "אבי אוחיון"
+      ],
+      "composers": [
+        "לא ידוע"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-בחורות-טובות",
+      "title": "בחורות טובות",
+      "albumId": "",
+      "year": 2025,
+      "collaborators": [
+        "שרית חדד"
+      ],
+      "composers": [
+        "אבי אוחיון",
+        "מתן דרור",
+        "אודיה אזולאי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-ביי",
+      "title": "ביי",
+      "albumId": "alb-ילדה-של-אמונה",
+      "year": 2024,
+      "collaborators": [],
+      "composers": [
+        "עדן אטד",
+        "אודיה אזולאי",
+        "טל קסטיאל"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-בימים-ההם",
+      "title": "בימים ההם",
+      "albumId": "alb-האמת",
+      "year": 2022,
+      "collaborators": [
+        "אושר כהן"
+      ],
+      "composers": [
+        "אושר כהן",
+        "לידור עייש"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-בלילות",
+      "title": "בלילות",
+      "albumId": "alb-האמת",
+      "year": 2023,
+      "collaborators": [
+        "עופר ניסים"
+      ],
+      "composers": [
+        "דולב רם",
+        "אודיה אזולאי",
+        "עופר ניסים",
+        "פן חזות",
+        "רון ביטון"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-בן-אדם",
+      "title": "בן אדם",
+      "albumId": "alb-ילדה-של-אמונה",
+      "year": 2024,
+      "collaborators": [],
+      "composers": [
+        "אלמוג קריאף",
+        "נדב אהרוני",
+        "אודיה אזולאי",
+        "צליל קליפי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-דם-של-גיבורים",
+      "title": "דם של גיבורים",
+      "albumId": "alb-חרבות-ברזל",
+      "year": 2023,
+      "collaborators": [],
+      "composers": [
+        "אופק יקותיאל",
+        "משה בן אברהם"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-האהבה-שלנו",
+      "title": "האהבה שלנו",
+      "albumId": "alb-אור",
+      "year": 2019,
+      "collaborators": [
+        "גיא",
+        "יהל"
+      ],
+      "composers": [
+        "לא ידוע"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-האמת",
+      "title": "האמת",
+      "albumId": "alb-האמת",
+      "year": 2022,
+      "collaborators": [
+        "רואי אדם"
+      ],
+      "composers": [
+        "אופק יקותיאל",
+        "משה בן אברהם"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-הביתה-לחזור",
+      "title": "הביתה לחזור",
+      "albumId": "alb-אור--יעלה-ויבוא",
+      "year": 2021,
+      "collaborators": [
+        "צאן ברזל מוזיקה"
+      ],
+      "composers": [
+        "אביבה אהרון",
+        "יורם טהרלב"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-הדם-שלי",
+      "title": "הדם שלי",
+      "albumId": "alb-גן-עדן-של-משוגעים",
+      "year": 2024,
+      "collaborators": [
+        "ששון איפרם שאולוב"
+      ],
+      "composers": [
+        "ששון איפרם שאולוב"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-הזוג-המלכותי",
+      "title": "הזוג המלכותי",
+      "albumId": "",
+      "year": 2023,
+      "collaborators": [],
+      "composers": [
+        "אודיה אזולאי",
+        "אופיר כהן"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-החיים-שלי-אחריך",
+      "title": "החיים שלי אחריך",
+      "albumId": "alb-האמת",
+      "year": 2022,
+      "collaborators": [
+        "תמר יהלומי",
+        "יונתן קלימי"
+      ],
+      "composers": [
+        "תמר יהלומי",
+        "יונתן קלימי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-הטוב-הרע-ועודיה",
+      "title": "הטוב הרע ועודיה",
+      "albumId": "alb-ילדה-של-אמונה",
+      "year": 2024,
+      "collaborators": [
+        "איזי",
+        "ליעד מאיר"
+      ],
+      "composers": [
+        "ארז שרון",
+        "ליעד מאיר",
+        "אודיה אזולאי",
+        "ירדן פלג"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-הכול-הכול-לטובה",
+      "title": "הכול הכול לטובה",
+      "albumId": "alb-van-dam",
+      "year": 2025,
+      "collaborators": [],
+      "composers": [
+        "אודיה אזולאי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-המועבט-האחרון-חלק-2",
+      "title": "המועבט האחרון (חלק 2)",
+      "albumId": "",
+      "year": 2023,
+      "collaborators": [
+        "רואי אדם"
+      ],
+      "composers": [
+        "אופק יקותיאל",
+        "משה בן אברהם"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-הרב-שלי-אומר",
+      "title": "הרב שלי אומר",
+      "albumId": "alb-האמת",
+      "year": 2022,
+      "collaborators": [],
+      "composers": [
+        "לא ידוע"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-השם-ירחם",
+      "title": "השם ירחם",
+      "albumId": "",
+      "year": 2025,
+      "collaborators": [
+        "טונה"
+      ],
+      "composers": [
+        "אודיה אזולאי",
+        "איתי זבולון",
+        "יקיר בן טוב",
+        "ניר דנן"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-התרגעות",
+      "title": "התרגעות",
+      "albumId": "alb-פסקול-הסרט-קרוב-אלי",
+      "year": 2024,
+      "collaborators": [],
+      "composers": [
+        "יהודה קרני",
+        "לחן עממי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-ואן-דאם",
+      "title": "ואן דאם",
+      "albumId": "alb-van-dam",
+      "year": 2025,
+      "collaborators": [
+        "גל אדם"
+      ],
+      "composers": [
+        "מתן דרור",
+        "גל אדם"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-חוזר-על-עצמו",
+      "title": "חוזר על עצמו",
+      "albumId": "alb-האמת",
+      "year": 2023,
+      "collaborators": [
+        "סתיו בגר"
+      ],
+      "composers": [
+        "סתיו בגר"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-חולמת",
+      "title": "חולמת",
+      "albumId": "alb-כל-הלחנים-נגמרו",
+      "year": 2025,
+      "collaborators": [
+        "אבי אוחיון"
+      ],
+      "composers": [
+        "לא ידוע"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-חורף-23",
+      "title": "חורף 23",
+      "albumId": "alb-חרבות-ברזל",
+      "year": 2023,
+      "collaborators": [
+        "איזי"
+      ],
+      "composers": [
+        "ארז שרון",
+        "נתי אבידן",
+        "אודיה אזולאי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-חראם",
+      "title": "חראם",
+      "albumId": "alb-אור",
+      "year": 2021,
+      "collaborators": [],
+      "composers": [
+        "אודיה אזולאי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-יין-ופסטה",
+      "title": "יין ופסטה",
+      "albumId": "alb-כל-הלחנים-נגמרו",
+      "year": 2025,
+      "collaborators": [
+        "טל קסטיאל"
+      ],
+      "composers": [
+        "עדן אטד",
+        "רז קופרמן"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-יכולה-לבד",
+      "title": "יכולה לבד",
+      "albumId": "alb-ילדה-של-אמונה",
+      "year": 2024,
+      "collaborators": [
+        "רז קופרמן",
+        "טל קסטיאל"
+      ],
+      "composers": [
+        "אורי שכיב"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-ילדה-של-אמונה",
+      "title": "ילדה של אמונה",
+      "albumId": "alb-ילדה-של-אמונה",
+      "year": 2024,
+      "collaborators": [
+        "שי הורוביץ"
+      ],
+      "composers": [
+        "מתן דרור"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-כפיים",
+      "title": "כפיים",
+      "albumId": "alb-אור",
+      "year": 2021,
+      "collaborators": [],
+      "composers": [
+        "גיא דאן"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-כשראיתי-אתכם-יחד",
+      "title": "כשראיתי אתכם יחד",
+      "albumId": "alb-ילדה-של-אמונה",
+      "year": 2024,
+      "collaborators": [],
+      "composers": [
+        "אלויה שיר",
+        "לחן עממי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-לונדון",
+      "title": "לונדון",
+      "albumId": "alb-ילדה-של-אמונה",
+      "year": 2024,
+      "collaborators": [
+        "עדן אטד",
+        "רז קופרמן",
+        "טל קסטיאל"
+      ],
+      "composers": [
+        "עדן אטד",
+        "רז קופרמן"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-לילה-טוב",
+      "title": "לילה טוב",
+      "albumId": "alb-ילדה-של-אמונה",
+      "year": 2024,
+      "collaborators": [
+        "עדן אטד",
+        "רז קופרמן",
+        "טל בן נון",
+        "טל קסטיאל"
+      ],
+      "composers": [
+        "לא ידוע"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-לילה-לא-רגוע",
+      "title": "לילה לא רגוע",
+      "albumId": "alb-ילדה-של-אמונה",
+      "year": 2024,
+      "collaborators": [
+        "אופיר כהן",
+        "תמיר צור"
+      ],
+      "composers": [
+        "תמיר צור"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-מאמי",
+      "title": "מאמי",
+      "albumId": "alb-האמת",
+      "year": 2022,
+      "collaborators": [
+        "נועה קירל"
+      ],
+      "composers": [
+        "אודיה אזולאי",
+        "צליל קליפי",
+        "ינון יהל",
+        "נועה קירל",
+        "מאי ספדיה"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-מה-איתך-אבא",
+      "title": "מה איתך אבא",
+      "albumId": "alb-אור",
+      "year": 2021,
+      "collaborators": [],
+      "composers": [
+        "אודיה אזולאי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-מה-אשיב-לך",
+      "title": "מה אשיב לך",
+      "albumId": "alb-אור",
+      "year": 2020,
+      "collaborators": [],
+      "composers": [
+        "לא ידוע"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-מה-היית-משנה-בי",
+      "title": "מה היית משנה בי",
+      "albumId": "alb-כל-הלחנים-נגמרו",
+      "year": 2025,
+      "collaborators": [
+        "אושר כהן"
+      ],
+      "composers": [
+        "אושר כהן"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-מוגזמת",
+      "title": "מוגזמת",
+      "albumId": "alb-אור",
+      "year": 2021,
+      "collaborators": [],
+      "composers": [
+        "גיא דאן"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-מי-אוהב-אותך-יותר-ממני",
+      "title": "מי אוהב אותך יותר ממני",
+      "albumId": "",
+      "year": 2024,
+      "collaborators": [
+        "ארקדי דוכין",
+        "מיכה שטרית"
+      ],
+      "composers": [
+        "אלמוג טבקה"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-מלאכית-לבנה-מאי-נעים-זל",
+      "title": "מלאכית לבנה (מאי נעים ז\"ל)",
+      "albumId": "alb-חרבות-ברזל",
+      "year": 2023,
+      "collaborators": [],
+      "composers": [
+        "אופיר מלול"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-נצנצים",
+      "title": "נצנצים",
+      "albumId": "alb-אור",
+      "year": 2021,
+      "collaborators": [
+        "גיא דאן"
+      ],
+      "composers": [
+        "לא ידוע"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-סטאי--אתה-שלי-חלק-1",
+      "title": "סטאי / אתה שלי (חלק 1)",
+      "albumId": "",
+      "year": 2023,
+      "collaborators": [
+        "אופק יקותיאל",
+        "משה בן אברהם"
+      ],
+      "composers": [
+        "לא ידוע"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-סיפורי-צדיקים",
+      "title": "סיפורי צדיקים",
+      "albumId": "alb-כל-הלחנים-נגמרו",
+      "year": 2025,
+      "collaborators": [
+        "בן צור"
+      ],
+      "composers": [
+        "אודיה אזולאי",
+        "אבי אוחיון",
+        "בן צור",
+        "אופיר כהן",
+        "יאיר אליצור"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-עובד-בכפר",
+      "title": "עובד בכפר",
+      "albumId": "alb-ילדה-של-אמונה",
+      "year": 2024,
+      "collaborators": [],
+      "composers": [
+        "מאור שטרית",
+        "אודיה אזולאי",
+        "רון ביטון"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-עוד-יום",
+      "title": "עוד יום",
+      "albumId": "alb-ילדה-של-אמונה",
+      "year": 2024,
+      "collaborators": [
+        "טליסמאן"
+      ],
+      "composers": [
+        "עדן אטד",
+        "אודיה אזולאי",
+        "רז קופרמן",
+        "טל בן נון",
+        "טל קסטיאל"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-פאפי",
+      "title": "פאפי",
+      "albumId": "",
+      "year": 2025,
+      "collaborators": [],
+      "composers": [
+        "עמית מרדכי",
+        "עידו נצר",
+        "אודיה אזולאי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-פוליטיקה",
+      "title": "פוליטיקה",
+      "albumId": "",
+      "year": 2024,
+      "collaborators": [
+        "אבי אוחיון",
+        "מתן דרור"
+      ],
+      "composers": [
+        "לא ידוע"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-פסיכולוגית",
+      "title": "פסיכולוגית",
+      "albumId": "alb-האמת",
+      "year": 2023,
+      "collaborators": [],
+      "composers": [
+        "תמר יהלומי",
+        "יונתן קלימי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-פרפרים",
+      "title": "פרפרים",
+      "albumId": "alb-כל-הלחנים-נגמרו",
+      "year": 2025,
+      "collaborators": [
+        "אלמוג קריאף",
+        "נדב אהרוני",
+        "צליל קליפי",
+        "אורי בנאי"
+      ],
+      "composers": [
+        "נדב אהרוני"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-ציפור-מדבר",
+      "title": "ציפור מדבר",
+      "albumId": "",
+      "year": 2023,
+      "collaborators": [
+        "יועד נבו",
+        "זאב נחמה"
+      ],
+      "composers": [
+        "לא ידוע"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-צמוד-צמוד",
+      "title": "צמוד צמוד",
+      "albumId": "",
+      "year": 2024,
+      "collaborators": [
+        "עומר אדם",
+        "שרק"
+      ],
+      "composers": [
+        "דולב רם",
+        "אלירן אליהו",
+        "אודיה אזולאי",
+        "עומר אדם",
+        "עמרי דהן",
+        "פן חזות",
+        "שי הורוביץ"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-קריוקי-פסנתר-בסלון",
+      "title": "קריוקי פסנתר בסלון",
+      "albumId": "alb-ילדה-של-אמונה",
+      "year": 2024,
+      "collaborators": [],
+      "composers": [
+        "גל אדם",
+        "אודיה אזולאי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-רוקדת-מול-כולם",
+      "title": "רוקדת מול כולם",
+      "albumId": "alb-חלק-לא-נפרד-מאחרים",
+      "year": 2025,
+      "collaborators": [
+        "עברי לידר"
+      ],
+      "composers": [
+        "עברי לידר"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-רוקי",
+      "title": "רוקי",
+      "albumId": "alb-van-dam",
+      "year": 2025,
+      "collaborators": [],
+      "composers": [
+        "אבי אוחיון",
+        "מתן דרור"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-רסיסי-קריסטל",
+      "title": "רסיסי קריסטל",
+      "albumId": "alb-להרים",
+      "year": 2024,
+      "collaborators": [
+        "סטטיק"
+      ],
+      "composers": [
+        "עמית מרדכי",
+        "עידו נצר",
+        "אודיה אזולאי",
+        "איתי שמעוני",
+        "דור גל",
+        "ירדן פלג",
+        "לירז רוסו"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-רק-אותך-אהבתי",
+      "title": "רק אותך אהבתי",
+      "albumId": "alb-האמת",
+      "year": 2023,
+      "collaborators": [],
+      "composers": [
+        "אודיה אזולאי",
+        "תמר יהלומי",
+        "יונתן קלימי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-רק-שיישאר",
+      "title": "רק שיישאר",
+      "albumId": "alb-אור",
+      "year": 2020,
+      "collaborators": [
+        "גיא מנטש",
+        "יהל דורון"
+      ],
+      "composers": [
+        "גיא",
+        "יהל"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-רשימת-קניות",
+      "title": "רשימת קניות",
+      "albumId": "",
+      "year": 2025,
+      "collaborators": [
+        "נס",
+        "סטילה"
+      ],
+      "composers": [
+        "דור סורוקר",
+        "נסיה לוי",
+        "אודיה אזולאי",
+        "אוראל שמאילוב",
+        "מתן חובי",
+        "בן טרייבר"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-שאנל-אזולאי",
+      "title": "שאנל אזולאי",
+      "albumId": "alb-כל-הלחנים-נגמרו",
+      "year": 2025,
+      "collaborators": [],
+      "composers": [
+        "אודיה אזולאי",
+        "אלירן אליהו",
+        "עמרי דהן",
+        "יאיר רוזנבלום",
+        "יורם טהרלב"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-שושו",
+      "title": "שושו",
+      "albumId": "alb-תסמינים-של-פרידה",
+      "year": 2023,
+      "collaborators": [
+        "עומר אדם"
+      ],
+      "composers": [
+        "אלמוג קריאף",
+        "עילי רביב",
+        "אודיה אזולאי",
+        "עומר אדם",
+        "שי הורוביץ"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-שיאהבו-אותי-ככה",
+      "title": "שיאהבו אותי ככה",
+      "albumId": "alb-האמת",
+      "year": 2022,
+      "collaborators": [],
+      "composers": [
+        "אודיה אזולאי"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-תהמר-עליי",
+      "title": "תהמר עליי",
+      "albumId": "",
+      "year": 2023,
+      "collaborators": [
+        "עדן בן זקן",
+        "נרקיס",
+        "נסרין קדרי"
+      ],
+      "composers": [
+        "אבי אוחיון",
+        "אודיה אזולאי",
+        "אופיר כהן",
+        "שמעון יחיא"
+      ],
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "song-תשבור-לי-תלב",
+      "title": "תשבור לי ת'לב",
+      "albumId": "alb-האמת",
+      "year": 2022,
+      "collaborators": [],
+      "composers": [
+        "אודיה אזולאי"
+      ],
+      "lyrics": "",
+      "story": ""
+    }
+  ]
+}

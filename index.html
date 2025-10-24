@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>אודיה – שירים ואלבומים</title>
+  <!-- Tailwind via CDN (no build needed) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style> body { background: linear-gradient(#eff6ff, #fff); } </style>
+</head>
+<body class="text-gray-800">
+  <div id="root"></div>
+
+  <!-- React 18 + Babel (so we can write JSX in-browser without build) -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <script type="text/babel">
+    const { useEffect, useMemo, useRef, useState } = React;
+
+    function Button({ children, className = "", ...props }) {
+      return (
+        <button
+          className={
+            "px-4 py-2 rounded-2xl shadow-sm border border-gray-200 hover:shadow transition text-sm " +
+            "bg-white/70 backdrop-blur hover:bg-white " +
+            className
+          }
+          {...props}
+        >
+          {children}
+        </button>
+      );
+    }
+
+    function Input({ className = "", ...props }) {
+      return (
+        <input
+          className={
+            "w-full rounded-xl border border-gray-300 px-3 py-2 text-sm outline-none " +
+            "focus:ring-2 focus:ring-blue-400 bg-white/80 " +
+            className
+          }
+          {...props}
+        />
+      );
+    }
+
+    function Textarea({ className = "", ...props }) {
+      return (
+        <textarea
+          className={
+            "w-full rounded-xl border border-gray-300 px-3 py-2 text-sm outline-none min-h-[120px] " +
+            "focus:ring-2 focus:ring-blue-400 bg-white/80 whitespace-pre-wrap " +
+            className
+          }
+          {...props}
+        />
+      );
+    }
+
+    function Chip({ children }) {
+      return (
+        <span className="px-2 py-0.5 rounded-full bg-gray-100 border border-gray-200 text-xs">
+          {children}
+        </span>
+      );
+    }
+
+    const LS_KEY = "odeya-discography-v1";
+
+    function normalize(str) {
+      return (str || "")
+        .toString()
+        .toLowerCase()
+        .replace(/"|”|“|'|׳|"/g, "")
+        .trim();
+    }
+
+    function usePersistentState(key, initial) {
+      const [state, setState] = useState(() => {
+        try {
+          const raw = localStorage.getItem(key);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        return initial;
+      });
+      useEffect(() => {
+        try { localStorage.setItem(key, JSON.stringify(state)); } catch (e) {}
+      }, [key, state]);
+      return [state, setState];
+    }
+
+    function AlbumCard({ album, selected, onClick, songCount }) {
+      return (
+        <button
+          onClick={onClick}
+          className={
+            "w-full text-right p-4 rounded-2xl border transition flex gap-3 items-center " +
+            (selected ? "bg-blue-50 border-blue-300" : "bg-white border-gray-200 hover:border-gray-300")
+          }
+        >
+          <div className="aspect-square w-14 rounded-xl bg-gradient-to-br from-gray-100 to-gray-200" />
+          <div className="flex-1">
+            <div className="font-medium text-base">{album.title}</div>
+            <div className="text-xs text-gray-500 flex gap-2 items-center">
+              <Chip>{album.type || "Album"}</Chip>
+              <span>•</span>
+              <span>{album.year || ""}</span>
+              <span>•</span>
+              <span>{songCount || 0} שירים</span>
+            </div>
+          </div>
+        </button>
+      );
+    }
+
+    function SongRow({ song, onOpen, admin }) {
+      return (
+        <div className="grid grid-cols-[1fr_auto] items-center p-3 border-b">
+          <div>
+            <div className="font-medium">{song.title}</div>
+            <div className="text-xs text-gray-500 mt-0.5 flex flex-wrap gap-2">
+              {song.collaborators?.length ? (<>
+                <span>משתתפים:</span>
+                {song.collaborators.map((c, i) => <Chip key={i}>{c}</Chip>)}
+              </>) : null}
+              {song.composers?.length ? (<>
+                <span>• מלחינים:</span>
+                {song.composers.map((c, i) => <Chip key={i}>{c}</Chip>)}
+              </>) : null}
+              {song.year ? (<><span>•</span><span>{song.year}</span></>) : null}
+            </div>
+          </div>
+          <div className="flex items-center gap-2">
+            <Button onClick={onOpen}>פתיחת שיר</Button>
+            {admin && <Button className="!border-orange-300" onClick={() => window.dispatchEvent(new CustomEvent("edit-song", { detail: song }))}>עריכה</Button>}
+          </div>
+        </div>
+      );
+    }
+
+    function Modal({ open, onClose, children }) {
+      if (!open) return null;
+      return (
+        <div className="fixed inset-0 z-50 bg-black/30 backdrop-blur-sm flex items-center justify-center p-4" onClick={onClose}>
+          <div className="max-h-[90vh] w-full max-w-3xl overflow-auto rounded-2xl bg-white p-4" onClick={e => e.stopPropagation()}>
+            {children}
+          </div>
+        </div>
+      );
+    }
+
+    function ExportJSONButton({ data }) {
+      const handle = () => {
+        const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `odeya-discography-${new Date().toISOString().slice(0,10)}.json`;
+        a.click();
+      };
+      return <Button onClick={handle}>ייצוא JSON</Button>;
+    }
+
+    function ImportJSONButton({ onData }) {
+      const ref = useRef(null);
+      return (<>
+        <input ref={ref} type="file" accept="application/json" hidden onChange={async (e) => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const text = await file.text();
+          const data = JSON.parse(text);
+          onData?.(data);
+        }} />
+        <Button onClick={() => ref.current?.click()}>ייבוא JSON</Button>
+      </>);
+    }
+
+    function OdeyaApp() {
+      useEffect(() => { document.documentElement.dir = "rtl"; }, []);
+
+      const seedData = {albums: [], songs: []};
+      const [data, setData] = usePersistentState(LS_KEY, seedData);
+      const [admin, setAdmin] = useState(false);
+      const [query, setQuery] = useState("");
+      const [albumId, setAlbumId] = useState("");
+      const [songOpen, setSongOpen] = useState(null);
+      const [modal, setModal] = useState(null);
+
+      // Load JSON from /data
+      useEffect(() => {
+        (async () => {
+          try {
+            const res = await fetch("./data/odeya_discography.json", { cache: "no-store" });
+            if (res.ok) {
+              const j = await res.json();
+              if (j?.songs?.length) setData(j);
+            }
+          } catch (e) {}
+        })();
+      }, []);
+
+      useEffect(() => {
+        const handler = (e) => setModal({ type: "song", initial: e.detail });
+        window.addEventListener("edit-song", handler);
+        return () => window.removeEventListener("edit-song", handler);
+      }, []);
+
+      const albums = useMemo(() => {
+        return [...(data.albums||[])].sort((a,b)=> (b.year||0)-(a.year||0) || a.title.localeCompare(b.title));
+      }, [data]);
+
+      const songs = useMemo(() => data.songs || [], [data]);
+
+      const albumSongCounts = useMemo(() => {
+        const m = {};
+        for (const s of songs) {
+          const id = s.albumId || "__no_album";
+          m[id] = (m[id]||0) + 1;
+        }
+        return m;
+      }, [songs]);
+
+      const filteredSongs = useMemo(() => {
+        const q = normalize(query);
+        const inAlbum = (s) => (albumId ? s.albumId === albumId : true);
+        if (!q) return songs.filter(inAlbum).sort((a,b)=> (b.year||0)-(a.year||0) || a.title.localeCompare(b.title));
+        return songs.filter(s => (
+          inAlbum(s) && (
+            normalize(s.title).includes(q) ||
+            normalize(albums.find(a=>a.id===s.albumId)?.title).includes(q) ||
+            (s.composers||[]).some(c=>normalize(c).includes(q)) ||
+            (s.collaborators||[]).some(c=>normalize(c).includes(q)) ||
+            String(s.year||"").includes(q)
+          )
+        )).sort((a,b)=> (b.year||0)-(a.year||0) || a.title.localeCompare(b.title));
+      }, [query, songs, albumId, albums]);
+
+      const currentAlbum = albums.find(a=>a.id===albumId);
+
+      const askAdmin = () => {
+        const pw = prompt("סיסמת ניהול (ברירת מחדל: admin)");
+        if (!pw) return;
+        if (pw === "admin") setAdmin(true);
+        else alert("סיסמה שגויה");
+      };
+
+      const removeSong = (id) => {
+        if (!confirm("למחוק את השיר?")) return;
+        setData({ ...data, songs: data.songs.filter(s=>s.id!==id) });
+      };
+
+      const removeAlbum = (id) => {
+        if (!confirm("למחוק את האלבום? (לא מוחק שירים, אך ינתק את שיוכם)")) return;
+        setData({ ...data, albums: data.albums.filter(a=>a.id!==id), songs: data.songs.map(s=> s.albumId===id ? { ...s, albumId: "" } : s ) });
+        if (albumId===id) setAlbumId("");
+      };
+
+      const importJSON = (j) => {
+        if (!j || !j.songs) return alert("קובץ לא תקין. נדרש אובייקט עם songs ו‑albums.");
+        setData(j);
+      };
+
+      return (
+        <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white text-gray-800">
+          <header className="sticky top-0 z-30 border-b bg-white/80 backdrop-blur">
+            <div className="max-w-6xl mx-auto p-3 flex items-center gap-3">
+              <div className="flex items-center gap-2">
+                <div className="w-8 h-8 rounded-xl bg-blue-500/10 border border-blue-300" />
+                <div className="font-semibold">אודיה – שירים ואלבומים</div>
+              </div>
+              <div className="ml-auto flex items-center gap-2">
+                {admin && <span className="px-2 py-1 rounded-xl text-xs bg-emerald-50 border border-emerald-200 text-emerald-700">מצב ניהול פעיל</span>}
+                {!admin && <Button onClick={askAdmin}>כניסה לניהול</Button>}
+                {admin && (<>
+                  <Button onClick={()=> setModal({ type:"album", initial:null })}>+ אלבום</Button>
+                  <Button onClick={()=> setModal({ type:"song", initial:null })}>+ שיר</Button>
+                  <ExportJSONButton data={data} />
+                  <ImportJSONButton onData={importJSON} />
+                  <Button className="!border-rose-300" onClick={()=> setAdmin(false)}>יציאה</Button>
+                </>) }
+              </div>
+            </div>
+          </header>
+
+          <main className="max-w-6xl mx-auto grid md:grid-cols-[280px_1fr] gap-4 p-4">
+            <aside>
+              <div className="p-3 rounded-2xl border bg-white">
+                <div className="flex items-center justify-between mb-2">
+                  <div className="font-semibold">אלבומים</div>
+                  {albumId && <Button className="!px-3 !py-1" onClick={()=> setAlbumId("")}>נקה</Button>}
+                </div>
+                <div className="space-y-2">
+                  {albums.map(a => (
+                    <div key={a.id} className="relative group">
+                      <AlbumCard album={a} songCount={albumSongCounts[a.id]||0} selected={albumId===a.id} onClick={()=> setAlbumId(a.id)} />
+                      {admin && (
+                        <div className="absolute left-2 top-2 hidden group-hover:flex gap-1">
+                          <Button className="!px-2 !py-1 !text-xs" onClick={()=> setModal({ type:"album", initial:a })}>ערוך</Button>
+                          <Button className="!px-2 !py-1 !text-xs !border-rose-300" onClick={()=> removeAlbum(a.id)}>מחק</Button>
+                        </div>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </aside>
+
+            <section>
+              <div className="p-3 rounded-2xl border bg-white">
+                <div className="flex flex-col md:flex-row gap-3 md:items-center mb-3">
+                  <Input placeholder="חפש לפי שם שיר / אלבום / מלחין / משתתף / שנה" value={query} onChange={(e)=> setQuery(e.target.value)} />
+                  <div className="text-sm text-gray-500 min-w-max px-2">סה"כ {filteredSongs.length} שירים</div>
+                </div>
+                {currentAlbum && (
+                  <div className="mb-3 flex items-center gap-3">
+                    <div className="w-16 h-16 rounded-xl bg-gradient-to-br from-gray-100 to-gray-200" />
+                    <div>
+                      <div className="text-lg font-semibold">{currentAlbum.title}</div>
+                      <div className="text-xs text-gray-500 flex gap-2 items-center">
+                        <Chip>{currentAlbum.type}</Chip>
+                        <span>•</span>
+                        <span>{currentAlbum.year}</span>
+                        <span>•</span>
+                        <span>{albumSongCounts[currentAlbum.id]||0} שירים</span>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
+                <div className="rounded-xl border overflow-hidden">
+                  {filteredSongs.map(s => (
+                    <div className="relative" key={s.id}>
+                      <SongRow song={s} admin={admin} onOpen={()=> setSongOpen(s)} />
+                      {admin && (
+                        <div className="absolute left-3 top-3 flex gap-2">
+                          <Button className="!px-2 !py-1 !text-xs" onClick={()=> setModal({ type:"song", initial:s })}>ערוך</Button>
+                          <Button className="!px-2 !py-1 !text-xs !border-rose-300" onClick={()=> removeSong(s.id)}>מחק</Button>
+                        </div>
+                      )}
+                    </div>
+                  ))}
+                  {filteredSongs.length === 0 && (
+                    <div className="p-6 text-center text-gray-500">לא נמצאו שירים תואמים</div>
+                  )}
+                </div>
+              </div>
+            </section>
+          </main>
+
+          <Modal open={!!songOpen} onClose={()=> setSongOpen(null)}>
+            {songOpen && (
+              <div className="space-y-3">
+                <div className="flex items-start justify-between">
+                  <div>
+                    <div className="text-xl font-semibold">{songOpen.title}</div>
+                    <div className="text-sm text-gray-500 flex flex-wrap gap-2 mt-1">
+                      {songOpen.year && <Chip>{songOpen.year}</Chip>}
+                      {songOpen.albumId && <Chip>{(albums.find(a=>a.id===songOpen.albumId)||{}).title}</Chip>}
+                    </div>
+                  </div>
+                  <Button onClick={()=> setSongOpen(null)}>סגור</Button>
+                </div>
+
+                {songOpen.collaborators?.length ? (
+                  <div className="flex gap-2 flex-wrap text-sm">
+                    <span className="text-gray-500">משתתפים:</span>
+                    {songOpen.collaborators.map((c,i)=>(<Chip key={i}>{c}</Chip>))}
+                  </div>
+                ) : null}
+
+                {songOpen.composers?.length ? (
+                  <div className="flex gap-2 flex-wrap text-sm">
+                    <span className="text-gray-500">מלחינים:</span>
+                    {songOpen.composers.map((c,i)=>(<Chip key={i}>{c}</Chip>))}
+                  </div>
+                ) : null}
+
+                <div className="grid md:grid-cols-2 gap-4">
+                  <div>
+                    <div className="text-sm font-semibold mb-1">מילות השיר</div>
+                    <div className="p-3 rounded-xl border bg-gray-50 whitespace-pre-wrap min-h-[120px]">
+                      {songOpen.lyrics?.trim() || <span className="text-gray-400">— טרם הוזנו מילים —</span>}
+                    </div>
+                  </div>
+                  <div>
+                    <div className="text-sm font-semibold mb-1">הסיפור מאחורי השיר</div>
+                    <div className="p-3 rounded-xl border bg-gray-50 whitespace-pre-wrap min-h-[120px]">
+                      {songOpen.story?.trim() || <span className="text-gray-400">— טרם הוזן סיפור —</span>}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            )}
+          </Modal>
+
+        </div>
+      );
+    }
+
+    ReactDOM.createRoot(document.getElementById('root')).render(<OdeyaApp/>);
+  </script>
+</body>
+</html>
